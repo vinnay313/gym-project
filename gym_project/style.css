@@ -1,0 +1,395 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #fff;
+    color: #222;
+    overflow-x: hidden;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    padding: 15px 60px;
+    background: rgba(17,17,17,0.95);
+    backdrop-filter: blur(8px);
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.navbar a {
+    color: #fff;
+    margin-left: 25px;
+    text-decoration: none;
+    font-weight: 400;
+    position: relative;
+}
+
+.navbar a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #fff;
+    left: 0;
+    bottom: -6px;
+    transition: width 0.3s ease;
+}
+
+.navbar a:hover::after {
+    width: 100%;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+                url("./assests.png/local_gym1.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    padding-top: 80px;
+}
+
+.hero h1 {
+    font-size: 56px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.hero p {
+    margin: 18px 0;
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* =========================
+   BUTTON
+========================= */
+.bw-btn {
+    background: linear-gradient(135deg, #fff, #ccc);
+    color: black;
+    border: none;
+    padding: 14px 34px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.35s ease;
+    border-radius: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.bw-btn:hover {
+    background: black;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+}
+
+/* =========================
+   SECTION HEADING
+========================= */
+.h21 {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin: 80px auto 60px;
+    position: relative;
+    width: fit-content;
+    padding-bottom: 12px;
+}
+
+.h21::after {
+    content: "";
+    position: absolute;
+    width: 60%;
+    height: 3px;
+    background: black;
+    left: 20%;
+    bottom: 0;
+    border-radius: 10px;
+}
+
+/* =========================
+   SERVICES CARDS
+========================= */
+.card-container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: stretch;
+    gap: 40px;
+    padding: 40px 8% 100px;
+}
+
+/* CARD */
+.card {
+    width: 320px;
+    min-height: 480px;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.35s ease;
+    border: 1px solid rgba(0,0,0,0.05);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+/* IMAGE */
+.card img {
+    display: block;
+    width: 240px;
+    height: 280px;
+    object-fit: cover;
+    margin: 30px auto 25px;
+    border-radius: 22px;
+    transition: all 0.35s ease;
+}
+
+/* CONTENT */
+.card-content {
+    text-align: center;
+    padding: 20px 25px 40px;
+}
+
+.card-content h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: black;
+    transition: color 0.35s ease;
+}
+
+.card-content p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #555;
+    transition: color 0.35s ease;
+}
+
+/* CARD HOVER */
+.card:hover {
+    background: linear-gradient(135deg, #000, #222);
+    transform: translateY(-12px);
+    box-shadow: 0 22px 45px rgba(0,0,0,0.4);
+}
+
+.card:hover h3,
+.card:hover p {
+    color: white;
+}
+
+.card:hover img {
+    transform: scale(1.08);
+    box-shadow: 0 10px 30px rgba(255,255,255,0.15);
+}
+
+/* WHY SECTION */
+.why-section {
+    background: #f8f8f8;
+    padding: 90px 10%;
+    text-align: center;
+}
+
+.why-title {
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 60px;
+    color: #111;
+}
+
+/* CONTAINER */
+.why-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 35px;
+}
+
+/* CARD */
+.why-card {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+/* ICON */
+.why-icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+/* TEXT */
+.why-card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #111;
+}
+
+.why-card p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+    .why-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .why-container {
+        grid-template-columns: 1fr;
+    }
+}
+.pricing {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.pricing h2 {
+    font-size: 34px;
+    margin-bottom: 50px;
+}
+
+/* container */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+}
+
+/* PRICE CARD */
+.price-card {
+    padding: 10px 35px;     /* 👈 slim height */
+    border-radius: 22px;
+    border: 2px solid black;
+    transition: all 0.35s ease;
+
+    /* height control */
+    line-height: 1;
+}
+
+/* remove default spacing */
+.price-card h3,
+.price-card p {
+    margin: 4px 0;
+}
+
+/* text sizes */
+.price-card h3 {
+    font-size: 20px;
+}
+
+.price-card p {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+/* hover */
+.price-card:hover {
+    background: black;
+    color: white;
+    transform: scale(1.07);
+}
+/* =========================
+   CONTACT
+========================= */
+.contact {
+    background: #f7f7f7;
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    font-size: 17px;
+    margin: 10px 0;
+}
+
+.contact .btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+.contact .btn:hover {
+    background: #222;
+    transform: translateY(-3px);
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+    background: #111;
+    color: #aaa;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 14px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+    .card-container,
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navbar {
+        padding: 15px 25px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+}
+.admin-link{
+    font-size:12px;
+    color:#aaa;
+    text-decoration:none;
+}
+.admin-link:hover{
+    color:white;
+}
+

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Join Our Gym</title>
+    <link rel="stylesheet" href="./join.css">
+    
+<body>
+
+<div class="bg-overlay">
+    <div class="form-wrapper">
+        <div class="form-box">
+            <h2>Become a Member</h2>
+            <p>Start your fitness journey with us</p>
+
+            <!-- Add id="joinForm" for JS -->
+            <form id="joinForm">
+
+                <div class="input-group">
+                    <input type="text" id="name" required>
+                    <label>Full Name</label>
+                </div>
+
+                <div class="input-group">
+                    <input type="tel" id="phone" required>
+                    <label>Phone Number</label>
+                </div>
+
+                <div class="input-group">
+                    <input type="email" id="email" required>
+                    <label>Email Address</label>
+                </div>
+
+                <div class="input-group">
+                    <select id="plan" required>
+                        <option value="" disabled selected></option>
+                        <option>Monthly Plan</option>
+                        <option>Quarterly Plan</option>
+                        <option>Yearly Plan</option>
+                    </select>
+                    <label>Select Plan</label>
+                </div>
+
+                <button type="submit">Join Now</button>
+            </form>
+
+        </div>
+    </div>
+</div>
+
+<!-- Add JS at bottom -->
+<script src="./script.js"></script>
+
+</body>
+</html>
